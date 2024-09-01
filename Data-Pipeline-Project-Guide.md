@@ -1,7 +1,3 @@
-# Data Pipeline Project Guide
-
-[TOC]
-
 ## Introduction
 
 This guide provides a step-by-step tutorial for manually collecting single-cell data from public databases. The project covers data inclusion and exclusion criteria, automated downloading, data import, preprocessing, and final upload to LaminDB.
